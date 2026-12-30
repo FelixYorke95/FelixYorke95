@@ -34,7 +34,7 @@ I'm always open to collaborating on interesting projects, discussing ideas, or j
 
 - **LinkedIn**: www.linkedin.com/in/felix-yorke-1995arch
 - **Email**: felixatoyorke@aol.com
-- **Portfolio**: [Your Portfolio Website](https://yourportfolio.com)
+- **Website**: [Your Portfolio Website](https://yorke.info)
 
 
 ## ⭐ Let's Collaborate!
